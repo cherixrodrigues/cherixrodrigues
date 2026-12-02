@@ -1,27 +1,24 @@
-## Hi, I'm Francisco 👋
+### Francisco Rodrigues
 
-**AI Developer** and MSc student in Computer Science & Engineering at [UTAD](https://www.utad.pt), based in Porto, Portugal.
+I build AI systems and check whether they actually work.
 
-I build AI systems that make it to production: LLM agents, Retrieval-Augmented Generation and tool-using workflows, on top of solid full-stack engineering.
+Right now that means an AI assistant inside a production platform for insurance, finance and real estate at Grupo L&F. Before that, a clinical management app I wrote as a freelancer, still in use with a nutritionist's real patients.
 
-- 🤖 **Now:** AI Developer intern at Grupo L&F, working on an AI assistant inside a production enterprise platform (LLMs, RAG, tool integration, agentic workflows)
-- 💼 **Freelance:** built and run a full-stack clinical management app used daily with real patients (React · TypeScript · Firebase)
-- 🎓 **Studying:** Machine Learning, Distributed Systems, Systems Integration, Cryptography & Information Security
+MSc in Computer Science & Engineering at UTAD. Porto.
 
-### ⭐ Featured projects
+---
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**Recruitment Decision Agent**](https://github.com/cherixrodrigues/soccersolver-decision-agent) | An AI agent that turns a sporting director's request into a MILP over real Transfermarkt data, explains the pick with calibrated confidence and exposes every tool over MCP. 62% successful signings vs 51% for the best simple rule on unseen seasons. | Python · LLMs · MILP · scikit-learn · FastAPI · MCP |
-| [**RP-CNN**](https://github.com/cherixrodrigues/RP-CNN-Classification) | Deep learning pipeline that classifies Retinitis Pigmentosa genes from medical images (ResNet-50 transfer learning, 5-fold CV). Results proposed for a scientific paper. | Python · PyTorch · torchvision · scikit-learn |
-| **Votium** | Decentralised e-voting platform: Ethereum smart contracts, cross-platform mobile app and a secured REST API (team project). | Solidity · React Native · TypeScript · Node.js · MongoDB |
+**[soccersolver-decision-agent](https://github.com/cherixrodrigues/soccersolver-decision-agent)**
+A sporting director asks for "a left back under 3M€ who fits LaLiga". The LLM writes the optimisation problem; it never picks the player. A MILP over real Transfermarkt data does. On seasons the model never saw, 62% of its signings worked out, against 51% for the best simple rule. Two earlier test scores were thrown out, one for a look-ahead leak and one for non-deterministic training, and the README says why.
 
-### 🛠️ Tech
+**[RP-CNN-Classification](https://github.com/cherixrodrigues/RP-CNN-Classification)**
+Classifying Retinitis Pigmentosa genes from retinal images with a fine-tuned ResNet-50 and 5-fold cross-validation. My professor proposed the results for a paper.
 
-**AI / ML:** Python · PyTorch · scikit-learn · LangGraph · LangChain · RAG · LLM agents · MCP · Prompt Engineering
-**Full stack:** TypeScript · React · React Native · Node.js · Express · FastAPI · C# · ASP.NET
-**Data & infra:** SQL Server · MongoDB · Firestore · Chroma · Docker · Kafka · RabbitMQ · Git · Linux
+**Votium**
+On-chain voting with a mobile app on top. Built as a team; stress-tested on a Raspberry Pi 3 with 1 GB of RAM to see where it breaks.
 
-### 📫 Contact
+---
 
-[LinkedIn](https://www.linkedin.com/in/franciscorodrigues-dev) · Open to AI/ML and full-stack roles in the Porto area (on-site or hybrid)
+Python, PyTorch, LangGraph, FastAPI, MCP. TypeScript and React when it needs a face. C# when someone else's system needs one.
+
+[LinkedIn](https://www.linkedin.com/in/franciscorodrigues-dev)
