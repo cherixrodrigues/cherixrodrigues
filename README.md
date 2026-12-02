@@ -1,24 +1,68 @@
-### Francisco Rodrigues
+# Francisco Rodrigues
 
-I build AI systems and check whether they actually work.
+**AI Developer** · MSc Computer Science & Engineering @ UTAD · Porto, Portugal
 
-Right now that means an AI assistant inside a production platform for insurance, finance and real estate at Grupo L&F. Before that, a clinical management app I wrote as a freelancer, still in use with a nutritionist's real patients.
-
-MSc in Computer Science & Engineering at UTAD. Porto.
+I like taking an AI idea from a notebook to something people can actually use, and measuring honestly whether it works.
 
 ---
 
-**[soccersolver-decision-agent](https://github.com/cherixrodrigues/soccersolver-decision-agent)**
-A sporting director asks for "a left back under 3M€ who fits LaLiga". The LLM writes the optimisation problem; it never picks the player. A MILP over real Transfermarkt data does. On seasons the model never saw, 62% of its signings worked out, against 51% for the best simple rule. Two earlier test scores were thrown out, one for a look-ahead leak and one for non-deterministic training, and the README says why.
+## What I build
 
-**[RP-CNN-Classification](https://github.com/cherixrodrigues/RP-CNN-Classification)**
-Classifying Retinitis Pigmentosa genes from medical images with a fine-tuned ResNet-50 and 5-fold cross-validation. My professor proposed the results for a paper.
+- **LLM agents** that call tools, plan in several steps and keep a human in the loop for anything that matters
+- **RAG systems** that answer from real business knowledge, with permissions and sources
+- **ML models evaluated on data they never saw**, with the failed experiments documented, not hidden
+- **The product around the model**: API, interface and deployment, so the AI doesn't stay in a notebook
 
-**Votium**
-On-chain voting with a mobile app on top. Built as a team; stress-tested on a Raspberry Pi 3 with 1 GB of RAM to see where it breaks.
+## Currently
+
+- **AI Developer @ Grupo L&F**: AI assistant inside a production platform for insurance, finance and real estate (LLMs, RAG, tool integration, agentic workflows)
+- **MSc @ UTAD**: Machine Learning, Distributed Systems, Systems Integration, Information Security
+- **Building**: new AI projects for this profile. More coming soon.
 
 ---
 
-Python, PyTorch, LangGraph, FastAPI, MCP. TypeScript and React when it needs a face. C# when someone else's system needs one.
+## Projects
 
-[LinkedIn](https://www.linkedin.com/in/franciscorodrigues-dev)
+### [Recruitment Decision Agent](https://github.com/cherixrodrigues/soccersolver-decision-agent)
+`Python` `LLMs` `MILP` `scikit-learn` `FastAPI` `MCP`
+
+An AI agent for football recruitment. A sporting director writes *"a left back under 3M€ who fits LaLiga"*.
+
+- The LLM turns the request into an optimisation problem; **it never picks the player**. A MILP over real Transfermarkt data does.
+- **62% successful signings vs 51%** for the best simple rule, on seasons the model never saw
+- Tool-calling loop that finds the smallest change when a search is impossible
+- Every tool exposed over **MCP**, usable from Claude Desktop or Claude Code
+- Two earlier test scores were thrown out (a look-ahead leak and non-deterministic training), and the README explains why
+
+### [RP-CNN](https://github.com/cherixrodrigues/RP-CNN-Classification)
+`Python` `PyTorch` `ResNet-50` `Transfer Learning`
+
+Deep learning classifier for Retinitis Pigmentosa genes from medical images.
+
+- Transfer learning with layer-wise fine-tuning across 5 gene groups
+- Validated with 5-fold cross-validation
+- Results proposed by my professor for a scientific paper
+
+### Votium
+`Solidity` `React Native` `Node.js` `MongoDB`
+
+Decentralised e-voting platform, built as a team.
+
+- Ballots stored on-chain with double-vote prevention
+- Cross-platform mobile app and a REST API secured with JWT and OTP
+- Stress-tested on a Raspberry Pi 3 with 1 GB of RAM
+
+---
+
+## Stack
+
+| | |
+|---|---|
+| **AI / ML** | Python · PyTorch · scikit-learn · LangGraph · LangChain · RAG · MCP |
+| **Backend** | FastAPI · Node.js · Express · C# / ASP.NET |
+| **Frontend** | TypeScript · React · React Native |
+| **Data & infra** | SQL Server · MongoDB · Firestore · Chroma · Docker · Kafka · RabbitMQ |
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/franciscorodrigues-dev) · Open to AI/ML roles in the Porto area
