@@ -43,7 +43,7 @@ Deep learning classifier for Retinitis Pigmentosa genes from medical images.
 - Validated with 5-fold cross-validation
 - Results proposed by my professor for a scientific paper
 
-### Votium
+### [Votium](https://github.com/FranciscoLopes8/Votium)
 `Solidity` `React Native` `Node.js` `MongoDB`
 
 Decentralised e-voting platform, built as a team.
